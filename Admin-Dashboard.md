@@ -6,8 +6,15 @@ so a pour at 1 am still counts as tonight.
 
 ![Tonight: the sentence about the night, what needs attention, the last pour, the taps and pours by hour](https://raw.githubusercontent.com/dlommm/Kegwall/main/docs/images/admin-tonight.jpg)
 
+The admin sits on a dark frame with each page on a lighter sheet, and each block of a page on
+its own panel. A 4 px strip under the top bar shows the colours of the beers on tap, in tap
+order, and every page opens on a faint copper band holding its sentence. Copper is kept for the
+one main action on a screen and for what is happening now (the current hour, a pour in
+progress). Light mode follows the same layers.
+
 **Needs attention** lists what needs doing, one row per kind of problem, each with one action.
-Problems come first (red diamond), then cautions (amber), then information (blue):
+Problems come first (red diamond, a red edge and a larger title), then cautions (amber edge), then
+information (blue, as plain ruled lines):
 
 | Row | When it shows | Action |
 |---|---|---|
@@ -25,9 +32,13 @@ Taps whose line-cleaning reminders are off are listed in a short note under the 
 Beside the list, the **last pour** shows its volume on the beer's color, the beer, the tap and
 how long ago, with **Assign it** when nobody has claimed it.
 
-**On tap now** shows every tap as a glass filled to its level in the beer's color, with the
-servings left (amber when the keg is low); select one to open it under Taps & kegs. **Tonight so
-far** charts pours per hour from 4 pm (or the first pour) with the current hour highlighted.
+**On tap now** shows every tap as a glass filled to its level in the beer's own color with a
+foam line on top, the tap number set large behind it, and the servings left. The words take dark
+or light ink depending on whether the beer or the empty glass is behind them. A low keg gets an
+amber edge and count, a kicked tap is an empty outline, and a stout keeps a warm rim so it shows
+on the dark page. Select one to open it under Taps & kegs. **Tonight so far** charts pours per
+hour from 4 pm (or the first pour), with each hour's count over its bar and the current hour in
+copper.
 
 The side column shows:
 
@@ -35,7 +46,8 @@ The side column shows:
   paired, at most four with a link to the rest;
 - **Hardware**: each configured source's state, the kegerator (the warmest Kegtron probe), each
   Govee sensor, and this server's CPU, memory, disk and temperature;
-- **Next to kick**: the three kegs projected to run out first;
+- **Next to kick**: the three kegs projected to run out first. A nearly empty keg with no
+  recent pours has no pace to project from, so it shows as "almost out";
 - **Lately**: the five latest events, with a link to Logs.
 
 Tonight never shows keg cost.
@@ -49,9 +61,12 @@ The admin has one top bar and no sidebar. From the left:
 - your taproom's name, which takes you back to Tonight;
 - six destinations: **Tonight**, **Taps & kegs**, **Beers**, **People**, **Screens** and
   **Insights**;
-- **Search** (or **Ctrl K** / **⌘K** from anywhere) to jump to any page by typing part of its
-  name; use the arrow keys and **Enter**, or **Escape** to close;
-- the notification bell, with the number of unread notifications;
+- **Search** (or **Ctrl K** / **⌘K** from anywhere) to jump to any page, or to a tap by its
+  number or beer ("oat" finds Tap 4 · Midnight Oats, with what's left and the beer's color); use
+  the arrow keys and **Enter**, or **Escape** to close;
+- the notification bell, with the number of unread notifications. Its panel opens with a sentence
+  ("Two need you." or "All caught up."), marks severity by shape as well as color (a diamond is
+  critical, a triangle a warning), and closes with **Escape**;
 - **Settings**;
 - your account menu (your initials): your name and role, **Open the wall**, **Sign out** and the
   running Kegwall version.

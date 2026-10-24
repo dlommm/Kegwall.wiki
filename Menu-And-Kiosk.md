@@ -6,7 +6,7 @@ the **kiosk** on the kegerator tablet where pourers pick their name, and the adm
 
 ## The phone menu (`/menu`)
 
-<img src="https://raw.githubusercontent.com/dlommm/Kegwall/main/docs/images/menu-phone.jpg" alt="The phone menu" width="320"> <img src="https://raw.githubusercontent.com/dlommm/Kegwall/main/docs/images/menu-beer-sheet.jpg" alt="The beer sheet" width="320">
+<img src="images/menu-phone.jpg" alt="The phone menu" width="320"> <img src="images/menu-beer-sheet.jpg" alt="The beer sheet" width="320">
 
 - **The newest keg leads.** A keg tapped in the last week fills the top of the page in its own
   color, with a sentence about it ("Just tapped on tap 11. Garage Brewing's English Barleywine,
@@ -30,9 +30,13 @@ the **kiosk** on the kegerator tablet where pourers pick their name, and the adm
 
 Every control on the menu is at least 44 px tall, checked by `tests/e2e/touch.spec.ts`.
 
+Each beer row has an edge in the beer's color that drains with its keg. Tapping a beer opens its
+sheet, which starts on a band in the beer's color. Unclaimed pours get one line near the top;
+**Find yours** jumps to the list of pours to claim.
+
 ## The kiosk (`/tablet/:wall`)
 
-<img src="https://raw.githubusercontent.com/dlommm/Kegwall/main/docs/images/kiosk.jpg" alt="Who's pouring?" width="480"> <img src="https://raw.githubusercontent.com/dlommm/Kegwall/main/docs/images/kiosk-armed.jpg" alt="Armed for a pourer" width="480">
+<img src="images/kiosk.jpg" alt="Who's pouring?" width="480"> <img src="images/kiosk-armed.jpg" alt="Armed for a pourer" width="480">
 
 - **Who's pouring?** The two people who poured most recently as big tiles, then everyone as
   64 px avatars on 132 px tiles. Past eight pourers a 56 px search appears; past twelve, an A–Z
@@ -46,6 +50,11 @@ Every control on the menu is at least 44 px tall, checked by `tests/e2e/touch.sp
 - **Group tabs.** **Start a group tab** keeps a running total for everyone who signs in until it's
   ended (unchanged).
 
+On **Who's pouring?** each name is a tab with a stripe of the beer that person last poured. While
+the tablet is armed, every tap's handle shows along the bottom in its beer's color; once a tap
+flows, its handle stands up and that beer fills the whole screen from the bottom with the ounces
+on top, then the foam settles on **Cheers**.
+
 ## Signing in and first-run setup
 
 ![Sign in](https://raw.githubusercontent.com/dlommm/Kegwall/main/docs/images/admin-signin.jpg)
@@ -55,6 +64,9 @@ prefers it) without the top bar. First run is one sequence with a progress bar: 
 owner account** (`/admin/setup`, which needs the setup token printed in the server log on first
 start), then name the taproom, connect Kegtron, Home Assistant, put the wall on a screen, and
 choose how updates install (`/admin/welcome`).
+
+The sign-in and setup screens show your taps as tall columns of beer at their keg levels beside
+the form. A fresh install shows quiet sample columns and says your taps will show up there.
 
 ---
 *Mirrored from [`docs/menu-and-kiosk.md`](https://github.com/dlommm/Kegwall/blob/main/docs/menu-and-kiosk.md). Edit the repo copy; this page is regenerated from it.*
