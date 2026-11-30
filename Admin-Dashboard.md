@@ -111,5 +111,8 @@ sheet along with Settings, **Open the wall** and **Sign out**. The sheet closes 
 page, press **Escape** or tap outside it. Every control in the bar and the sheet is at least 44 px
 tall.
 
+Section links wrap on narrow screens so you can see every page in the current destination. The
+notification panel fits the screen, and its bell regains focus when you close it with **Escape**.
+
 ---
 *Mirrored from [`docs/admin-dashboard.md`](https://github.com/dlommm/Kegwall/blob/main/docs/admin-dashboard.md). Edit the repo copy; this page is regenerated from it.*
